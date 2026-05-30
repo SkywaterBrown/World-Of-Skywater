@@ -7,7 +7,14 @@
     "watch": "node build.js --watch",
     "serve": "npx serve dist"
   },
-  "keywords": ["static-site", "blog", "personal"],
+  "keywords": [
+    "static-site",
+    "blog",
+    "personal"
+  ],
   "author": "Skywater",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
 }
